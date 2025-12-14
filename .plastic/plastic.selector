@@ -1,0 +1,3 @@
+repository "Doom/Doom@4674122159960@cloud"
+  path "/"
+    smartbranch "/main/Desenvolvimento Kauê"
